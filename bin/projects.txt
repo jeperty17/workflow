@@ -1,0 +1,2 @@
+# Projects whose loop files bin/sync.py copies into loop/examples/ (one path per line).
+~/Documents/School/Y3S1/IS4108/Code/ai-risk-report-generator
