@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "source": "agent-native",
+  "appSkillId": "visual-plans",
+  "displayName": "Agent-Native Plan",
+  "skillName": "visual-recap",
+  "contentHash": "3132bbcf835b0b54",
+  "mcpUrl": "https://plan.agent-native.com/_agent-native/mcp",
+  "installedAt": "2026-06-17T11:45:46.871Z",
+  "updateCommand": "npx @agent-native/core@latest skills update visual-recap",
+  "planMode": "hosted",
+  "updatedAt": "2026-10-19T16:56:37.927671",
+  "sourcePackage": "@agent-native/recap-cli@0.5.74"
+}
