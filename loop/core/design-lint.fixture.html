@@ -1,0 +1,25 @@
+<!doctype html><meta charset=utf-8><title>design-lint fixture</title>
+<!-- Self-check: every check in design-lint.mjs should fire on this page (icon-centre also on the "top icon" row, sibling-align on the "Wrapping Titles" cards; the centred/aligned/inline cases must stay quiet). Run:
+node design-lint.mjs --config design-lint.fixture.json --out /tmp/fixture-ledger.md -->
+<style>:root{--navy:#000f47;--grey:#eef1f6}body{margin:0;font:14px sans-serif}main{display:block;padding:20px;width:900px}
+button{font:inherit;border:1px solid #ccc;background:#fff;padding:4px 10px}button:hover{background:#fff}
+.bar{display:flex}.bar button:nth-child(2){margin-left:30px}.bar button{margin-left:8px}
+.ico{display:inline-flex;align-items:flex-start;gap:6px}.ico svg{width:16px;height:16px;margin-top:10px}
+td,th{padding:6px;border-bottom:1px solid #ddd}th{text-align:left}td.r{text-align:right}
+.menu{position:absolute;left:1250px;top:60px;background:#fff;border:1px solid #ccc}.faint{color:#bbb}
+.row{display:flex;gap:10px;margin-top:12px}.ibox{width:32px;height:32px;background:var(--grey);display:flex;align-items:center;justify-content:center}.row.top .ibox{align-self:flex-start}.row.mid{align-items:center}
+.cards{display:flex;gap:10px;align-items:flex-start;margin-top:12px}.card{width:150px;background:var(--grey);padding:6px}.progress{height:6px;background:var(--navy);margin-top:6px}
+.tab{width:50px}.cut{display:inline-block;width:60px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}</style>
+<main><h1>my lowercase title</h1>
+<div class=bar><button>One</button><button>Two</button><button>Three</button></div>
+<p><button class=ico><svg viewBox="0 0 16 16"><circle cx=8 cy=8 r=7 /></svg>Misaligned icon</button>
+<button class=tab>Wrapping tab label</button> <span class=cut>this text is cut off for sure</span> <span class=faint>faint text</span></p>
+<table style="width:600px"><thead><tr><th>Name</th><th>Amount</th></tr></thead><tbody><tr><td>A</td><td class=r>1</td></tr><tr><td>B</td><td class=r>2</td></tr></tbody></table>
+<button aria-haspopup=menu id=m>Open menu</button><div class=menu id=menu role=menu hidden>
+<button role=menuitem><svg width=14 height=14><circle cx=7 cy=7 r=6 /></svg> With icon</button><button role=menuitem>Plain one</button><button role=menuitem>Plain two</button></div>
+<div class=row><span class=ibox><svg width=16 height=16><circle cx=8 cy=8 r=7 /></svg></span><div><div>Top icon title</div><div>Quoted line of the finding</div><div>Reason it was flagged</div></div></div>
+<div class="row mid"><span class=ibox><svg width=16 height=16><circle cx=8 cy=8 r=7 /></svg></span><div><div>Centred icon title</div><div>Quoted line of the finding</div><div>Reason it was flagged</div></div></div>
+<div class=cards><div class=card><div class=ttl>Occupancy and Hazards at the Site</div><div class=progress></div></div><div class=card><div class=ttl>Fire</div><div class=progress></div></div><div class=card><div class=ttl>Wrapping Titles in Two Lines</div><div class=progress></div></div><div class=card><div class=ttl>Water</div><div class=progress></div></div></div>
+<div class=cards><div class=card><div class=ttl>Fire</div><div class=progress></div></div><div class=card><div class=ttl>Water</div><div class=progress></div></div><div class=card><div class=ttl>Power</div><div class=progress></div></div><div class=card><div class=ttl>Theft</div><div class=progress></div></div></div>
+<p style="width:300px">An inline icon <svg width=14 height=14 style="vertical-align:-2px"><circle cx=7 cy=7 r=6 /></svg> sits inside a paragraph of running text that wraps over several lines so no row rule should apply to it at all.</p>
+<div style="border:1px solid #ccc;height:300px;margin-top:20px">short</div><script>m.onclick=()=>menu.hidden=false</script></main>

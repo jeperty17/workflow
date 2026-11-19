@@ -1,0 +1,799 @@
+{
+  "baseUrl": "http://localhost:3000",
+  "widths": [
+    375,
+    1280,
+    1440,
+    1920
+  ],
+  "main": "main",
+  "title": "h1",
+  "caseRule": "title",
+  "knownNames": [
+    "MarshBot",
+    "Marsh",
+    "RAM",
+    "OFI",
+    "COPE"
+  ],
+  "users": {
+    "engineer": {
+      "email": "alex.rowe@example.com",
+      "password": "<password>"
+    },
+    "admin": {
+      "email": "sana.patel@example.com",
+      "password": "<password>"
+    }
+  },
+  "login": {
+    "path": "/",
+    "steps": [
+      {
+        "fill": "label:Work email",
+        "value": "{email}"
+      },
+      {
+        "fill": "label:Password",
+        "value": "{password}"
+      },
+      {
+        "click": "button[type=submit]"
+      }
+    ]
+  },
+  "sidebar": {
+    "nav": "nav",
+    "collapse": "button[aria-label='Collapse sidebar']",
+    "expand": "button[aria-label='Expand sidebar']"
+  },
+  "tolerances": {
+    "px": 2,
+    "iconY": 1.5,
+    "gap": 2,
+    "gutter": 64,
+    "tall": 96
+  },
+  "grids": [
+    {
+      "head": ".at-head",
+      "row": ".at-row"
+    }
+  ],
+  "ignore": {
+    "*": [
+      ".sonner",
+      "[data-sonner-toaster]"
+    ]
+  },
+  "screens": [
+    {
+      "name": "Assessments",
+      "path": "/assessments",
+      "group": "lists"
+    },
+    {
+      "name": "Clients",
+      "path": "/clients",
+      "group": "lists"
+    },
+    {
+      "name": "Client detail",
+      "path": "/clients",
+      "group": "client-tabs",
+      "setup": [
+        {
+          "click": "role:button|Open Harbourline"
+        },
+        {
+          "waitFor": "[role=tab]"
+        }
+      ]
+    },
+    {
+      "name": "Client sites",
+      "path": "/clients",
+      "group": "client-tabs",
+      "setup": [
+        {
+          "click": "role:button|Open Harbourline"
+        },
+        {
+          "waitFor": "[role=tab]"
+        },
+        {
+          "click": "role:tab|Sites"
+        },
+        {
+          "wait": 500
+        }
+      ]
+    },
+    {
+      "name": "Client documents",
+      "path": "/clients",
+      "group": "client-tabs",
+      "setup": [
+        {
+          "click": "role:button|Open Harbourline"
+        },
+        {
+          "waitFor": "[role=tab]"
+        },
+        {
+          "click": "role:tab|Documents"
+        },
+        {
+          "wait": 500
+        }
+      ]
+    },
+    {
+      "name": "New assessment",
+      "path": "/assessments/new"
+    },
+    {
+      "name": "Assessment overview",
+      "path": "/assessment?ref=RPT-2026-0411&tab=overview",
+      "group": "assessment-tabs"
+    },
+    {
+      "name": "Assessment checklist",
+      "path": "/assessment?ref=RPT-2026-0411&tab=checklist",
+      "group": "assessment-tabs"
+    },
+    {
+      "name": "Assessment observations",
+      "path": "/assessment?ref=RPT-2026-0411&tab=observations",
+      "group": "assessment-tabs"
+    },
+    {
+      "name": "Assessment generation",
+      "path": "/assessment?ref=RPT-2026-0411&tab=generation",
+      "group": "assessment-tabs"
+    },
+    {
+      "name": "Assessment review",
+      "path": "/assessment?ref=RPT-2026-0411&tab=review",
+      "group": "assessment-tabs"
+    },
+    {
+      "name": "Assessment export",
+      "path": "/assessment?ref=RPT-2026-0411&tab=export",
+      "group": "assessment-tabs"
+    },
+    {
+      "name": "Inbox",
+      "path": "/inbox"
+    },
+    {
+      "name": "Ask MarshBot",
+      "path": "/ask"
+    },
+    {
+      "name": "Site observation",
+      "path": "/site-observation"
+    },
+    {
+      "name": "Accounts",
+      "path": "/admin/users",
+      "user": "admin"
+    },
+    {
+      "name": "Knowledge base",
+      "path": "/admin/knowledge-base",
+      "user": "admin"
+    },
+    {
+      "name": "Usage and costs",
+      "path": "/usage-costs",
+      "user": "admin"
+    },
+    {
+      "name": "MarshBot survey day",
+      "path": "/assessment?ref=RPT-2026-0072&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot checklist",
+      "path": "/assessment?ref=RPT-2026-0100&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot gaps",
+      "path": "/assessment?ref=RPT-2026-0100&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        },
+        {
+          "click": "role:button|What else?"
+        },
+        {
+          "wait": 14000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot visit question",
+      "path": "/assessment?ref=RPT-2026-0056&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot calendar",
+      "path": "/assessment?ref=RPT-2026-0056&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        },
+        {
+          "click": "role:button|Another visit"
+        },
+        {
+          "wait": 600
+        }
+      ]
+    },
+    {
+      "name": "MarshBot nothing open",
+      "path": "/assessment?ref=RPT-2026-0101&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot setup",
+      "path": "/assessment?ref=RPT-2026-0082&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot prepare",
+      "path": "/assessment?ref=RPT-2026-0083&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot before you generate",
+      "path": "/assessment?ref=RPT-2026-0092&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot generate nearly done",
+      "path": "/assessment?ref=RPT-2026-0102&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot review",
+      "path": "/assessment?ref=RPT-2026-0074&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot review nearly done",
+      "path": "/assessment?ref=RPT-2026-0103&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot ready to export",
+      "path": "/assessment?ref=RPT-2026-0094&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot exported changed",
+      "path": "/assessment?ref=RPT-2026-0096&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot exported clean",
+      "path": "/assessment?ref=RPT-2026-0097&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot admin view",
+      "path": "/assessment?ref=RPT-2026-0074&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ],
+      "user": "admin"
+    },
+    {
+      "name": "MarshBot details",
+      "path": "/assessment?ref=RPT-2026-0099&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        },
+        {
+          "click": "role:button|Details"
+        },
+        {
+          "wait": 800
+        }
+      ],
+      "sidebar": false,
+      "main": "dialog[open]"
+    },
+    {
+      "name": "MarshBot site map",
+      "path": "/assessment?ref=RPT-2026-0099&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        },
+        {
+          "click": "role:button|Details"
+        },
+        {
+          "wait": 800
+        },
+        {
+          "click": "role:button|Open Map"
+        },
+        {
+          "wait": 800
+        }
+      ],
+      "sidebar": false,
+      "main": "dialog[open]"
+    },
+    {
+      "name": "MarshBot r8 setup",
+      "path": "/assessment?ref=RPT-2026-0109&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot r8 survey day",
+      "path": "/assessment?ref=RPT-2026-0110&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot r8 generate",
+      "path": "/assessment?ref=RPT-2026-0111&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot r8 review",
+      "path": "/assessment?ref=RPT-2026-0112&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot r8 overdue catch-up",
+      "path": "/assessment?ref=RPT-2026-0113&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot r8 admin skipped stage",
+      "path": "/assessment?ref=RPT-2026-0112&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ],
+      "user": "admin"
+    },
+    {
+      "name": "MarshBot r9 prepare read",
+      "path": "/assessment?ref=RPT-2026-0129&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot r9 capture gaps",
+      "path": "/assessment?ref=RPT-2026-0130&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot r9 ready for generation",
+      "path": "/assessment?ref=RPT-2026-0131&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot r9 review frozen card",
+      "path": "/assessment?ref=RPT-2026-0133&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot r9 setup to prepare",
+      "path": "/assessment?ref=RPT-2026-0128&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    },
+    {
+      "name": "MarshBot r9 details panel",
+      "path": "/assessment?ref=RPT-2026-0128&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        },
+        {
+          "click": "role:button|Details"
+        },
+        {
+          "wait": 800
+        }
+      ],
+      "sidebar": false,
+      "main": "dialog[open]"
+    },
+    {
+      "name": "MarshBot r9 edit details dialog",
+      "path": "/assessment?ref=RPT-2026-0128&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        },
+        {
+          "click": "role:button|Details"
+        },
+        {
+          "wait": 800
+        },
+        {
+          "click": "role:button|Edit Details"
+        },
+        {
+          "wait": 800
+        }
+      ],
+      "sidebar": false,
+      "main": "dialog[open].ds-dialog--v2, .ds-dialog--v2[open]"
+    },
+    {
+      "name": "GN-13 Generation ready",
+      "path": "/assessment?ref=RPT-2026-0176&tab=generate",
+      "group": "assessment-tabs",
+      "setup": [
+        {
+          "waitFor": ".gx-steps"
+        }
+      ]
+    },
+    {
+      "name": "GN-13 Generation no observations",
+      "path": "/assessment?ref=RPT-2026-0177&tab=generate",
+      "group": "assessment-tabs",
+      "setup": [
+        {
+          "waitFor": ".gx-steps"
+        }
+      ]
+    },
+    {
+      "name": "GN-13 Generation transcribing",
+      "path": "/assessment?ref=RPT-2026-0178&tab=generate",
+      "group": "assessment-tabs",
+      "setup": [
+        {
+          "waitFor": ".gx-steps"
+        }
+      ]
+    },
+    {
+      "name": "GN-13 Generation input needed",
+      "path": "/assessment?ref=RPT-2026-0179&tab=generate",
+      "group": "assessment-tabs",
+      "setup": [
+        {
+          "waitFor": ".gx-steps"
+        }
+      ]
+    },
+    {
+      "name": "GN-13 Generation input partly done",
+      "path": "/assessment?ref=RPT-2026-0180&tab=generate",
+      "group": "assessment-tabs",
+      "setup": [
+        {
+          "waitFor": ".gx-steps"
+        }
+      ]
+    },
+    {
+      "name": "GN-13 Generation ready from input",
+      "path": "/assessment?ref=RPT-2026-0181&tab=generate",
+      "group": "assessment-tabs",
+      "setup": [
+        {
+          "waitFor": ".gx-steps"
+        }
+      ]
+    },
+    {
+      "name": "GN-13 Generation report drafted",
+      "path": "/assessment?ref=RPT-2026-0182&tab=generate",
+      "group": "assessment-tabs",
+      "setup": [
+        {
+          "waitFor": ".gx-steps"
+        }
+      ]
+    },
+    {
+      "name": "GN-13 Generation out of date",
+      "path": "/assessment?ref=RPT-2026-0183&tab=generate",
+      "group": "assessment-tabs",
+      "setup": [
+        {
+          "waitFor": ".gx-steps"
+        }
+      ]
+    },
+    {
+      "name": "GN-13 Generation section not drafted",
+      "path": "/assessment?ref=RPT-2026-0184&tab=generate",
+      "group": "assessment-tabs",
+      "setup": [
+        {
+          "waitFor": ".gx-steps"
+        }
+      ]
+    },
+    {
+      "name": "GN-13 Generation admin view only",
+      "path": "/assessment?ref=RPT-2026-0176&tab=generate",
+      "group": "assessment-tabs",
+      "setup": [
+        {
+          "waitFor": ".gx-steps"
+        }
+      ],
+      "user": "admin"
+    },
+    {
+      "name": "GN-13 Review after first drafting",
+      "path": "/assessment?ref=RPT-2026-0179&tab=review",
+      "group": "assessment-tabs",
+      "setup": [
+        {
+          "waitFor": ".rv-rail-row"
+        }
+      ]
+    },
+    {
+      "name": "GN-13 Review all drafted",
+      "path": "/assessment?ref=RPT-2026-0182&tab=review",
+      "group": "assessment-tabs",
+      "setup": [
+        {
+          "waitFor": ".rv-rail-row"
+        }
+      ]
+    },
+    {
+      "name": "GN-13 MarshBot input needed",
+      "path": "/assessment?ref=RPT-2026-0179&tab=overview",
+      "group": "marshbot",
+      "setup": [
+        {
+          "waitFor": ".mbt-turn"
+        },
+        {
+          "wait": 9000
+        }
+      ]
+    }
+  ],
+  "groups": {
+    "lists": {
+      "content": ".at-card, .cl-card"
+    },
+    "client-tabs": {
+      "content": "[role=tablist]"
+    },
+    "assessment-tabs": {
+      "content": "[role=tablist]"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "version": 2,
+  "base": "main",
+  "instruction_file": "CLAUDE.local.md",
+  "spec_dir": ".local-docs/specs",
+  "ui_paths": ["client/src/"],
+  "skills": {
+    "full": {
+      "plan": ["grilling", "domain-modeling", "to-spec"],
+      "build": ["implement", "tdd", "ponytail"],
+      "check": ["code-review", "ponytail-review", "receiving-code-review", "verification-before-completion"],
+      "commit": ["commit"],
+      "pr": ["backlog-rewrite", "pr"]
+    },
+    "light": {
+      "plan": [],
+      "build": ["tdd", "ponytail"],
+      "check": ["code-review", "ponytail-review", "receiving-code-review", "verification-before-completion"],
+      "commit": ["commit"],
+      "pr": ["pr"]
+    }
+  },
+  "ui_skills": {
+    "full": {
+      "plan": ["find-animation-opportunities"],
+      "build": ["apple-design", "mobile-native", "impeccable", "animate"],
+      "check": ["web-design-guidelines", "break-ui", "impeccable", "playwright-cli"]
+    },
+    "light": {
+      "build": ["apple-design", "mobile-native", "impeccable"],
+      "check": ["web-design-guidelines", "break-ui", "impeccable", "playwright-cli"]
+    }
+  },
+  "check": [
+    "cd client && npx eslint . && npx prettier --check . && npm test && npm run build",
+    "cd server && npx eslint . && npx prettier --check . && npm test && npm run build",
+    "cd microservices/ingestion-service && uv run ruff check . && uv run ruff format --check . && uv run pytest -q --tb=short -m 'not slow and not inspect and not model and not e2e and not chroma and not live'",
+    "cd microservices/rag-service && uv run ruff check . && uv run ruff format --check . && uv run --extra dev pytest -q --tb=short",
+    "cd microservices/privacy-service && uv run ruff check . && uv run ruff format --check . && uv run --extra dev pytest -q --tb=short",
+    "cd microservices/speech-ocr-service && uv run ruff check . && uv run ruff format --check ."
+  ],
+  "check_timeout": 600,
+  "skill_paths": {}
+}

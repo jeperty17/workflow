@@ -1,0 +1,2 @@
+{ "baseUrl": ".", "widths": [1280], "skip": ["fixed"], "hoverWidth": 1280, "caseRule": "title", "knownNames": ["MarshBot"],
+  "screens": [{ "name": "Fixture", "path": "/design-lint.fixture.html" }] }
