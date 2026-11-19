@@ -9,6 +9,7 @@ workflow/
 ├── install.sh     one-time setup: links everything into ~/.agents and ~/.claude
 ├── skills/        the skills, grouped by purpose          → skills/README.md
 ├── loop/          the feature loop, its gate and lint      → loop/README.md
+├── CLAUDE.global.md  the owner's full ~/.claude/CLAUDE.md, for reference
 └── bin/sync.py    keeps this repo in step with the owner's machine
 ```
 
@@ -41,6 +42,10 @@ Paste this into Claude Code or Codex:
 
 > Clone https://github.com/jeperty17/workflow, run its install.sh, read loop/README.md, then set up the loop in this project.
 
+## The owner's global instructions
+
+[`CLAUDE.global.md`](CLAUDE.global.md) is the owner's whole `~/.claude/CLAUDE.md`: coding habits, when to delegate to sub-agents and on which model, output style, frontend checks, and the loop rules. `install.sh` doesn't copy it; it only appends the loop rules to yours. Take whatever parts you like.
+
 ## How the files reach your agent
 
 ```
@@ -58,6 +63,7 @@ Claude Code reads `~/.claude/`, Codex and most other agents read `~/.agents/`, a
 2. A skill an updater replaced is copied back over the repo version.
 3. [`skills/plugins.json`](skills/plugins.json) is rewritten from your installed plugins.
 4. Projects listed in `bin/projects.txt` have their loop settings copied into `loop/examples/`.
+5. `~/.claude/CLAUDE.md` is copied to `CLAUDE.global.md`.
 
 What's left for you is to commit and push.
 

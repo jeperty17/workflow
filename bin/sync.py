@@ -12,7 +12,7 @@ you pass --sync. Safe to run any time; it is quiet when nothing changed.
   4. Each project listed in bin/projects.txt has its loop files copied into
      loop/examples/<project>/ (test-login passwords are blanked).
   5. The "Loop engineering" section of ~/.claude/CLAUDE.md is copied to
-     loop/setup/global-instructions.md.
+     loop/setup/global-instructions.md, and the whole file to CLAUDE.global.md.
 
 The loop itself (~/.agents/loop) is a link to loop/core, so it never needs syncing.
 """
@@ -136,7 +136,9 @@ def main():
     relink(skills, say)
     write_plugins()
     mirror_projects()
-    loop_rules = section(open(f'{HOME}/.claude/CLAUDE.md').read(), 'Loop engineering')
+    global_rules = open(f'{HOME}/.claude/CLAUDE.md').read()
+    open(f'{REPO}/CLAUDE.global.md', 'w').write(global_rules)  # not named CLAUDE.md, so it never loads as this repo's rules
+    loop_rules = section(global_rules, 'Loop engineering')
     if loop_rules:  # the global rules install.sh adds to CLAUDE.md / AGENTS.md
         open(f'{REPO}/loop/setup/global-instructions.md', 'w').write(loop_rules)
     if glob.glob(f'{REPO}/skills/_new/*') and not quiet:
