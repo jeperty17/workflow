@@ -10,7 +10,7 @@ This folder holds the 32 we use day to day, sorted by what they're for:
 | [`motion/`](motion/) | Deciding what moves, how, and what shouldn't | `animate`, `find-animation-opportunities` |
 | [`git-and-delivery/`](git-and-delivery/) | Commits, PRs, explaining what shipped | `commit`, `pr`, `visual-recap` |
 | [`quality/`](quality/) | Proving work is right before calling it done | `verification-before-completion`, `playwright-cli` |
-| [`agent-habits/`](agent-habits/) | How the agent spends money, reports status, hands over, writes | `efficient-frontier`, `quick-recap` |
+| [`agent-habits/`](agent-habits/) | How the agent spends money, reports status, hands over, writes | `efficient-orchestrator`, `quick-recap` |
 
 **[INDEX.md](INDEX.md)** has one line per skill: when to use it, which loop phase calls it, and where it came from.
 **[plugins.json](plugins.json)** lists the Claude Code plugins we also use (they add more skills, like `grilling` and `tdd`).
@@ -20,7 +20,7 @@ This folder holds the 32 we use day to day, sorted by what they're for:
 1. **Most skills fire on their own.** The agent reads every skill's one-line description and loads the full skill when your request matches. Ask for "a toast that confirms the save" and `animate` and `ask-sonner` come in by themselves.
 2. **Some are manual only.** `prototype`, `pick-ui-library`, `review-animations`, and the plugin skills `to-spec` and `implement`: type `/name` (or ask for it by name) when you want them.
 3. **The loop calls the rest for you.** For a feature, the [loop](../loop/README.md) runs a fixed set per phase: `grilling` and `find-animation-opportunities` while planning, `tdd`, `ponytail`, `impeccable` and `apple-design` while building, the review skills while checking, `commit` and `pr` at the end. A gate makes sure none get skipped.
-4. **Global habits sit in your instruction file.** One line each in `CLAUDE.md` / `AGENTS.md` makes a skill always-on, for example "use /quick-recap for final status" or "use /efficient-frontier on expensive models".
+4. **Global habits sit in your instruction file.** One line each in `CLAUDE.md` / `AGENTS.md` makes a skill always-on, for example "use /quick-recap for final status" or "use /stay-within-limits on long parallel runs".
 
 ## Where they came from
 
