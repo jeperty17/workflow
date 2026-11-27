@@ -28,7 +28,7 @@ This folder holds the 32 we use day to day, sorted by what they're for:
 
 ## Where they came from
 
-28 of the 32 are other people's, copied unchanged apart from leaving out Codex setup files, each with its repo's `LICENSE` (all MIT or Apache 2.0). The **Source** column in [INDEX.md](INDEX.md) links each one to its repo; star them there. 4 are ours: `commit`, `pr`, `backlog-rewrite` and `code-walkthrough`, plus `loop-setup`, which lives with the loop.
+28 of the 32 are other people's, copied unchanged at their latest version, each with its repo's `LICENSE` (all MIT or Apache 2.0). The **Source** column in [INDEX.md](INDEX.md) links each one to its repo; star them there. 4 are ours: `commit`, `pr`, `backlog-rewrite` and `code-walkthrough`, plus `loop-setup`, which lives with the loop.
 
 To update one later, copy the newer folder from its source repo over ours. Or reinstall it with its usual installer: on the owner's machine, `bin/sync.py` notices the fresh copy and brings it back into this repo.
 

@@ -86,4 +86,4 @@ It sends a notification and **leaves a skill alone** if upstream removed or rena
 
 ## Credits
 
-Most skills are other people's work, copied with their licences and unchanged except that Codex setup files (`agents/openai.yaml` and `agents/*.toml`) are left out. The Source column in [skills/INDEX.md](skills/INDEX.md) links each one to its home: emilkowalski, pbakaus, BuilderIO, Leonxlnx, obra, mattpocock, blader, github, microsoft and vercel-labs. Our own work (the loop, `commit`, `pr`, `backlog-rewrite`, `code-walkthrough`, `loop-setup`, the scripts) is MIT licensed; see [LICENSE](LICENSE).
+Most skills are other people's work, copied unchanged with their licences. The Source column in [skills/INDEX.md](skills/INDEX.md) links each one to its home: emilkowalski, pbakaus, BuilderIO, Leonxlnx, obra, mattpocock, blader, github, microsoft and vercel-labs. Our own work (the loop, `commit`, `pr`, `backlog-rewrite`, `code-walkthrough`, `loop-setup`, the scripts) is MIT licensed; see [LICENSE](LICENSE).
