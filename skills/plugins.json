@@ -5,11 +5,6 @@
     "marketplace": "thedotmack/claude-mem"
   },
   {
-    "plugin": "codex@openai-codex",
-    "version": "1.0.6",
-    "marketplace": "openai/codex-plugin-cc"
-  },
-  {
     "plugin": "i-have-adhd@i-have-adhd",
     "version": "0.4.1",
     "marketplace": "ayghri/i-have-adhd"

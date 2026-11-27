@@ -22,6 +22,7 @@ HOME = os.path.expanduser('~')
 REPO = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 AGENTS, CLAUDE = f'{HOME}/.agents/skills', f'{HOME}/.claude/skills'
 NOT_SKILLS = {'synced', '.trash'}  # synced = skills Claude's apps manage themselves
+NOT_LISTED = {'codex@openai-codex'}  # installed here, but not part of the shared setup
 IGNORE = shutil.ignore_patterns('.DS_Store', '.git', 'node_modules', '__pycache__')
 
 
@@ -96,7 +97,7 @@ def write_plugins():
     enabled = json.load(open(f'{HOME}/.claude/settings.json')).get('enabledPlugins', {})
     out = []
     for pid, entries in sorted(installed.items()):
-        if not enabled.get(pid):
+        if not enabled.get(pid) or pid in NOT_LISTED:
             continue
         _, market = pid.split('@')
         src = markets.get(market, {}).get('source', {})

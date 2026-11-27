@@ -83,5 +83,4 @@ Installed by Claude Code's plugin manager, not stored here. The list with versio
 | [`ponytail`](https://github.com/DietrichGebert/ponytail) | "Smallest change that fully works" mode | `ponytail` (while building), `ponytail-review` (over-engineering review), `ponytail-audit` | Build, Check |
 | [`claude-mem`](https://github.com/thedotmack/claude-mem) | Memory across sessions | `mem-search` (did we solve this before?), `handoff`, `smart-explore` | |
 | [`i-have-adhd`](https://github.com/ayghri/i-have-adhd) | Answer-first output: lead with the action, numbered steps, no filler | always on | |
-| [`codex`](https://github.com/openai/codex-plugin-cc) | Hands a review or task to the Codex CLI | `adversarial-review` (the loop's second reviewer) | Check |
 | [`typescript-lsp`, `pyright-lsp`](https://github.com/anthropics/claude-plugins-official) | Code navigation for TypeScript and Python | | |
