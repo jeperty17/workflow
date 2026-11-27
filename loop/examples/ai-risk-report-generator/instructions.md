@@ -19,7 +19,7 @@ Use the shared baseline at `~/.agents/loop/loop.md` (lanes, phases, ledger, comm
 
 **Scope.** You and every helper agent change only what the acceptance criteria, the spec or my feedback name. Never remove or change an existing control, feature or teammate's work unless I asked for it (asking to remove, redesign or rethink something counts). "In future" applies to later work, not to what is running now.
 
-At each phase, use efficient-orchestrator to decide delegation. A missing skill, connector or dependency is a specific blocker, not permission to skip it silently. The to-spec and implement plugin skills are manual-invocation-only: read their SKILL.md (a file read counts for the gate). This project's scope and approval rules override their generic extra-story, publishing and early-commit instructions. Do not create acceptance criteria or tracker entries I did not request.
+At each phase, read `~/.agents/skills/efficient-orchestrator/SKILL.md` and follow it to decide delegation; this is my standing request for it. A missing skill, connector or dependency is a specific blocker, not permission to skip it silently. The to-spec and implement plugin skills are manual-invocation-only: read their SKILL.md (a file read counts for the gate). This project's scope and approval rules override their generic extra-story, publishing and early-commit instructions. Do not create acceptance criteria or tracker entries I did not request.
 
 ## Frontend changes
 

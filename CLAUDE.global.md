@@ -109,10 +109,11 @@ Report what was checked in the final recap. If the app can't be run, say so — 
 <!-- BEGIN @agent-native/skills -->
 
 When writing final response status indicators, use the /quick-recap skill always.
-When using a high-cost frontier model for codebase-heavy work, use the /efficient-orchestrator skill always.
 When long-running or parallel work needs usage-limit checks, use the /stay-within-limits skill always.
 
 <!-- END @agent-native/skills -->
+
+For all codebase-heavy work, read `~/.agents/skills/efficient-orchestrator/SKILL.md` and follow it. This is my standing request, so don't wait for me to ask for it by name.
 
 <!-- BEGIN loop engineering -->
 ## Loop engineering

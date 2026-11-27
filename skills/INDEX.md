@@ -61,7 +61,7 @@ How the agent spends money, reports status, hands over and writes. Folder: [`age
 
 | Skill | Use it when… | Loop phase | Source |
 |---|---|---|---|
-| [`efficient-orchestrator`](agent-habits/efficient-orchestrator/) | You ask for it by name, on an expensive model: cheaper subagents do research, coding and tests; judgement stays with the main model. It never starts itself. | any phase, on request | [BuilderIO/skills](https://github.com/BuilderIO/skills) |
+| [`efficient-orchestrator`](agent-habits/efficient-orchestrator/) | You ask for it by name, on an expensive model: cheaper subagents do research, coding and tests; judgement stays with the main model. It never starts itself; for automatic use, tell your instruction file to read and follow it (see [CLAUDE.global.md](../CLAUDE.global.md)). | any phase, on request | [BuilderIO/skills](https://github.com/BuilderIO/skills) |
 | [`stay-within-limits`](agent-habits/stay-within-limits/) | A long or parallel task could hit the 5-hour or weekly usage cap: check usage between waves. | | [BuilderIO/skills](https://github.com/BuilderIO/skills) |
 | [`quick-recap`](agent-habits/quick-recap/) | You want every answer to end with a red/yellow/green status block. | | [BuilderIO/skills](https://github.com/BuilderIO/skills) |
 | [`handoff`](agent-habits/handoff/) | A session is getting long: write a handoff doc so a fresh agent can continue. | | [mattpocock/skills](https://github.com/mattpocock/skills) |
