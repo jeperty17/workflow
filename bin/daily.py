@@ -107,6 +107,11 @@ def assemble(skill, upstream, dest):
                     continue
                 os.makedirs(os.path.dirname(os.path.join(into, rel)), exist_ok=True)
                 shutil.copy2(full, os.path.join(into, rel))
+    # We don't keep Codex's setup files, so an upstream update must not bring them back.
+    for path in glob.glob(f'{dest}/agents/openai.yaml') + glob.glob(f'{dest}/agents/*.toml'):
+        os.remove(path)
+    if os.path.isdir(f'{dest}/agents') and not os.listdir(f'{dest}/agents'):
+        os.rmdir(f'{dest}/agents')
 
 
 def front(text, key):

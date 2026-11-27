@@ -77,6 +77,13 @@ class DailyUpdate(unittest.TestCase):
         self.assertEqual(self.pushed('skills/group/demo/extra.md'), 'extra\n')
         self.assertEqual(self.pushed('skills/group/demo/LICENSE'), 'MIT\n')
 
+    def test_codex_files_are_left_out(self):
+        for name in ('openai.yaml', 'helper.toml', 'helper.md'):
+            write(f'{self.up}/skills/demo/agents/{name}', 'x\n')
+        self.publish('add helpers')
+        self.daily()
+        self.assertEqual(os.listdir(f'{self.repo}/skills/group/demo/agents'), ['helper.md'])
+
     def test_renamed_folder_is_held(self):
         sh(self.up, 'git', 'mv', 'skills/demo', 'skills/demo-two')
         self.publish('rename')

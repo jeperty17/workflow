@@ -118,7 +118,7 @@
         ""
       ]
     ],
-    "synced": "31f0e0aaa4fb4dce2312ee4fad72a99147c0fc810dcfcc249b2dda9a187f0c7b"
+    "synced": "03bfc59331a24c0f02446be4958e7fa9cdec88c90522a9e69800623511275b79"
   },
   "humanizer": {
     "folder": "agent-habits/humanizer",
@@ -140,7 +140,7 @@
       "agents",
       "scripts"
     ],
-    "synced": "7dc8a61d4b538582b27a48f3087b3a02266956b55e0ab17f0730c9f43ef82e1b"
+    "synced": "070ab3985041ddaa9d0989cccff9acbb84af8e9aeeb09c444389376c644df791"
   },
   "impeccable": {
     "folder": "design/impeccable",
@@ -153,13 +153,9 @@
       [
         ".claude/agents/impeccable-*.md",
         "agents"
-      ],
-      [
-        ".agents/skills/impeccable/agents",
-        "agents"
       ]
     ],
-    "synced": "e8a4f05e22d5f3e381f251fdee836afe381a48f3f7940ca5aa348e909c20ae4d"
+    "synced": "73633b241eba92bafc249e891f3101c602ada8fe3d79f4cb0fd5a1f7c82b51bb"
   },
   "improve-animations": {
     "folder": "motion/improve-animations",
@@ -236,7 +232,7 @@
         ""
       ]
     ],
-    "synced": "87e9d52a33c69f5d755b600e96deb121dc3fcb11270d027315b0d58c36eb7be6"
+    "synced": "cdba1cfb25e715d5c376c92af0fe6ec5d0b43226ebc04e4c6101615b27b0da1f"
   },
   "receiving-code-review": {
     "folder": "quality/receiving-code-review",
