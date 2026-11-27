@@ -7,15 +7,18 @@
 #   ./install.sh --no-plugins  skip the Claude Code plugins
 #   ./install.sh --sync        also add hooks that run bin/sync.py (for the repo's owner:
 #                              new skills and plugin changes flow back into this folder)
+#   ./install.sh --daily       also schedule bin/daily.py, which updates skills, commits and
+#                              pushes every day (macOS; for the repo's owner)
 set -euo pipefail
 
 REPO="$(cd "$(dirname "$0")" && pwd)"
 BACKUP="$HOME/.agents/backups/workflow-$(date +%Y%m%d-%H%M%S)"
-PLUGINS=1; SYNC=0
+PLUGINS=1; SYNC=0; DAILY=0
 for arg in "$@"; do
   case "$arg" in
     --no-plugins) PLUGINS=0 ;;
     --sync) SYNC=1 ;;
+    --daily) DAILY=1 ;;
     *) echo "unknown option: $arg"; exit 2 ;;
   esac
 done
@@ -130,6 +133,13 @@ if [ "$PLUGINS" = 1 ] && command -v claude >/dev/null; then
     done
 elif [ "$PLUGINS" = 1 ]; then
   warn "Claude Code not found: skipped plugins (see skills/plugins.json)"
+fi
+
+# 8. Daily updates: optional, because it pushes to this repo's GitHub remote on its own.
+if [ "$DAILY" = 1 ]; then
+  say "8. Scheduling the daily skill update"
+  if [ "$(uname)" = Darwin ]; then python3 "$REPO/bin/daily.py" --install
+  else warn "only macOS is supported: schedule 'python3 $REPO/bin/daily.py' yourself"; fi
 fi
 
 say "Done."

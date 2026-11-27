@@ -77,6 +77,18 @@ def relink(skills, say):
         link(f'{base}/INDEX.md', index)
 
 
+def link_agents():
+    """Links impeccable's helper agents, so one added by an update works; drops links to removed ones."""
+    os.makedirs(f'{HOME}/.claude/agents', exist_ok=True)
+    for agent in glob.glob(f'{REPO}/skills/design/impeccable/agents/*.md'):
+        path = f'{HOME}/.claude/agents/{os.path.basename(agent)}'
+        if os.path.islink(path) or not os.path.exists(path):  # never replace a real file of yours
+            link(path, agent)
+    for path in glob.glob(f'{HOME}/.claude/agents/*.md'):
+        if os.path.islink(path) and not os.path.exists(path) and os.readlink(path).startswith(REPO + '/'):
+            os.remove(path)
+
+
 def write_plugins():
     """Writes skills/plugins.json: each enabled plugin and where its marketplace lives."""
     installed = json.load(open(f'{HOME}/.claude/plugins/installed_plugins.json')).get('plugins', {})
@@ -134,6 +146,7 @@ def main():
     skills = repo_skills()
     adopt_new_folders(skills, say)
     relink(skills, say)
+    link_agents()
     write_plugins()
     mirror_projects()
     global_rules = open(f'{HOME}/.claude/CLAUDE.md').read()

@@ -22,6 +22,10 @@ This folder holds the 32 we use day to day, sorted by what they're for:
 3. **The loop calls the rest for you.** For a feature, the [loop](../loop/README.md) runs a fixed set per phase: `grilling` and `find-animation-opportunities` while planning, `tdd`, `ponytail`, `impeccable` and `apple-design` while building, the review skills while checking, `commit` and `pr` at the end. A gate makes sure none get skipped.
 4. **Global habits sit in your instruction file.** One line each in `CLAUDE.md` / `AGENTS.md` makes a skill always-on, for example "use /quick-recap for final status" or "use /stay-within-limits on long parallel runs".
 
+## Daily updates
+
+[`../bin/daily.py`](../bin/daily.py) keeps downloaded skills current from the sources in [`../bin/skill-sources.json`](../bin/skill-sources.json). To track a new one, add its folder, repo and path there with `"synced": ""`, while your copy still matches the source. `redesign-existing-projects` isn't listed because upstream removed it.
+
 ## Where they came from
 
 28 of the 32 are other people's, copied unchanged at their latest version, each with its repo's `LICENSE` (all MIT or Apache 2.0). The **Source** column in [INDEX.md](INDEX.md) links each one to its repo; star them there. 4 are ours: `commit`, `pr`, `backlog-rewrite` and `code-walkthrough`, plus `loop-setup`, which lives with the loop.

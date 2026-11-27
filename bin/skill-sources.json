@@ -1,0 +1,318 @@
+{
+  "animate": {
+    "folder": "motion/animate",
+    "repo": "https://github.com/emilkowalski/skills",
+    "from": [
+      [
+        "skills/animate",
+        ""
+      ]
+    ],
+    "synced": "b62d84e7594a39924f322e60a645c007ce11681813e61ce4c72c78516f933f29"
+  },
+  "animation-performance": {
+    "folder": "motion/animation-performance",
+    "repo": "https://github.com/emilkowalski/skills",
+    "from": [
+      [
+        "skills/animation-performance",
+        ""
+      ]
+    ],
+    "synced": "ec205f801ffc5f1636ff558bbd49ade1668c4142d71b17eac236fb2531968174"
+  },
+  "apple-design": {
+    "folder": "design/apple-design",
+    "repo": "https://github.com/emilkowalski/skills",
+    "from": [
+      [
+        "skills/apple-design",
+        ""
+      ]
+    ],
+    "synced": "4783c94d030c8e4281141428d4bba005133cb80330080dd9239b2f1ad13828ef"
+  },
+  "ask-sonner": {
+    "folder": "design/ask-sonner",
+    "repo": "https://github.com/emilkowalski/skills",
+    "from": [
+      [
+        "skills/ask-sonner",
+        ""
+      ]
+    ],
+    "synced": "49910d418ae80f006f3a9c74d08ffc8e3a50b971190a6a173cfd482a1940b8e3"
+  },
+  "break-ui": {
+    "folder": "design/break-ui",
+    "repo": "https://github.com/emilkowalski/skills",
+    "from": [
+      [
+        "skills/break-ui",
+        ""
+      ]
+    ],
+    "synced": "c975605918aecaff0b96109e3f1f34a243c4e94b4b3875db2d66a05d5d9578e0"
+  },
+  "design-taste-frontend": {
+    "folder": "design/design-taste-frontend",
+    "repo": "https://github.com/Leonxlnx/taste-skill",
+    "from": [
+      [
+        "skills/taste-skill",
+        ""
+      ]
+    ],
+    "synced": "fb65d701d4883d1d09dd6ea2356296b321dffac13a6ff913e356b23c2fb63806"
+  },
+  "efficient-orchestrator": {
+    "folder": "agent-habits/efficient-orchestrator",
+    "repo": "https://github.com/BuilderIO/skills",
+    "from": [
+      [
+        "skills/efficient-orchestrator",
+        ""
+      ]
+    ],
+    "synced": "ed23beb309ac257cc66b898a53c437fa81c96b01209d2c378b275cf3945e6689"
+  },
+  "emil-design-eng": {
+    "folder": "design/emil-design-eng",
+    "repo": "https://github.com/emilkowalski/skills",
+    "from": [
+      [
+        "skills/emil-design-eng",
+        ""
+      ]
+    ],
+    "synced": "9a49be5e2fc8f4f838a07507c2c812b6a5fd365e1a0667d25f3b023bd8ffe589"
+  },
+  "find-animation-opportunities": {
+    "folder": "motion/find-animation-opportunities",
+    "repo": "https://github.com/emilkowalski/skills",
+    "from": [
+      [
+        "skills/find-animation-opportunities",
+        ""
+      ]
+    ],
+    "synced": "60fd803b592096fc07a05809e6f611604368aa4d6e25caa17981a21b94cbeb81"
+  },
+  "gh-stack": {
+    "folder": "git-and-delivery/gh-stack",
+    "repo": "https://github.com/github/gh-stack",
+    "from": [
+      [
+        "skills/gh-stack",
+        ""
+      ]
+    ],
+    "synced": "3173bcded083a058b159a15a525e23292ac16b4c2781ec07d199e95fe7e0cd2e"
+  },
+  "handoff": {
+    "folder": "agent-habits/handoff",
+    "repo": "https://github.com/mattpocock/skills",
+    "from": [
+      [
+        "skills/productivity/handoff",
+        ""
+      ]
+    ],
+    "synced": "31f0e0aaa4fb4dce2312ee4fad72a99147c0fc810dcfcc249b2dda9a187f0c7b"
+  },
+  "humanizer": {
+    "folder": "agent-habits/humanizer",
+    "repo": "https://github.com/blader/humanizer",
+    "from": [
+      [
+        "",
+        ""
+      ]
+    ],
+    "only": [
+      ".claude-plugin",
+      ".cursor-plugin",
+      ".github",
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "README.md",
+      "SKILL.md",
+      "agents",
+      "scripts"
+    ],
+    "synced": "c87479d0c0b23d80453b68be555749256b4fa18d1bcfc55de89f704dd14ed21d"
+  },
+  "impeccable": {
+    "folder": "design/impeccable",
+    "repo": "https://github.com/pbakaus/impeccable",
+    "from": [
+      [
+        ".claude/skills/impeccable",
+        ""
+      ],
+      [
+        ".claude/agents/impeccable-*.md",
+        "agents"
+      ],
+      [
+        ".agents/skills/impeccable/agents",
+        "agents"
+      ]
+    ],
+    "synced": "5ae92dde03866db034bbc601a4c69dd3156086efa502ae74e1b404b020349819"
+  },
+  "improve-animations": {
+    "folder": "motion/improve-animations",
+    "repo": "https://github.com/emilkowalski/skills",
+    "from": [
+      [
+        "skills/improve-animations",
+        ""
+      ]
+    ],
+    "synced": "a53da3e6653a70d0c086c1782861c65fddefc205b4dadfe061c43669c125e60e"
+  },
+  "mobile-native": {
+    "folder": "design/mobile-native",
+    "repo": "https://github.com/emilkowalski/skills",
+    "from": [
+      [
+        "skills/mobile-native",
+        ""
+      ]
+    ],
+    "synced": "ce453cda44b2626e42851452d2aada3ae4510da3d504df1cb54e116440b60237"
+  },
+  "pick-ui-library": {
+    "folder": "design/pick-ui-library",
+    "repo": "https://github.com/emilkowalski/skills",
+    "from": [
+      [
+        "skills/pick-ui-library",
+        ""
+      ]
+    ],
+    "synced": "f1568e2144b70ef4c3921ff9aff5e6a2aba5445a74f7adeb023526c5f096111f"
+  },
+  "playwright-cli": {
+    "folder": "quality/playwright-cli",
+    "repo": "https://github.com/microsoft/playwright-cli",
+    "from": [
+      [
+        "skills/playwright-cli",
+        ""
+      ]
+    ],
+    "synced": "9a63eee346134dc937225f048c6e235045cde3f80c36e3ab7945fe1ebab41436"
+  },
+  "prototype": {
+    "folder": "design/prototype",
+    "repo": "https://github.com/emilkowalski/skills",
+    "from": [
+      [
+        "skills/prototype",
+        ""
+      ]
+    ],
+    "synced": "0b08cb534d5d2827fadfbd395e9205e2c6c3e4d306143a0b1ca5394f2f9cec33"
+  },
+  "quick-recap": {
+    "folder": "agent-habits/quick-recap",
+    "repo": "https://github.com/BuilderIO/skills",
+    "from": [
+      [
+        "skills/quick-recap",
+        ""
+      ]
+    ],
+    "synced": "419c65c84cc8c5757d3a9f3dee5df023345c3d3235f0a96af6dbac35eead424a"
+  },
+  "read-the-damn-docs": {
+    "folder": "quality/read-the-damn-docs",
+    "repo": "https://github.com/BuilderIO/skills",
+    "from": [
+      [
+        "skills/read-the-damn-docs",
+        ""
+      ]
+    ],
+    "synced": "87e9d52a33c69f5d755b600e96deb121dc3fcb11270d027315b0d58c36eb7be6"
+  },
+  "receiving-code-review": {
+    "folder": "quality/receiving-code-review",
+    "repo": "https://github.com/obra/superpowers",
+    "from": [
+      [
+        "skills/receiving-code-review",
+        ""
+      ]
+    ],
+    "synced": "b088c04ecf144e8d54f14016cd2483cc7936da0625ce1b9ab8e4daf1b4e439ec"
+  },
+  "remove-animations": {
+    "folder": "motion/remove-animations",
+    "repo": "https://github.com/emilkowalski/skills",
+    "from": [
+      [
+        "skills/remove-animations",
+        ""
+      ]
+    ],
+    "synced": "033fd5ec0fd73574ad669dd7be32a2ef1f15b68d4599c9cdb0733742060283d1"
+  },
+  "review-animations": {
+    "folder": "motion/review-animations",
+    "repo": "https://github.com/emilkowalski/skills",
+    "from": [
+      [
+        "skills/review-animations",
+        ""
+      ]
+    ],
+    "synced": "84037f69440f397db1cb9d7453ef13092a4c98f1f8e10cf164143475d1cc0091"
+  },
+  "stay-within-limits": {
+    "folder": "agent-habits/stay-within-limits",
+    "repo": "https://github.com/BuilderIO/skills",
+    "from": [
+      [
+        "skills/stay-within-limits",
+        ""
+      ]
+    ],
+    "synced": "f35032cf2b3fdd74e5f99e282f5e39c0f43329b841a741a97f6961406ba358d8"
+  },
+  "verification-before-completion": {
+    "folder": "quality/verification-before-completion",
+    "repo": "https://github.com/obra/superpowers",
+    "from": [
+      [
+        "skills/verification-before-completion",
+        ""
+      ]
+    ],
+    "synced": "8694e1b87f813ff417feb9d56c1c0f7f86633f6f3d005afbc18c027fcb41d9b6"
+  },
+  "visual-recap": {
+    "folder": "git-and-delivery/visual-recap",
+    "repo": "https://github.com/BuilderIO/skills",
+    "from": [
+      [
+        "skills/visual-recap",
+        ""
+      ]
+    ],
+    "synced": "5d31fafb9b3b51010cc964236cada30309887d5846b17684a618c14da83aaa83"
+  },
+  "web-design-guidelines": {
+    "folder": "design/web-design-guidelines",
+    "repo": "https://github.com/vercel-labs/agent-skills",
+    "from": [
+      [
+        "skills/web-design-guidelines",
+        ""
+      ]
+    ],
+    "synced": "78bd88aabc110dec8f2cc3ace777c721ca9a541df6f845a787dd410b60939ca4"
+  }
+}

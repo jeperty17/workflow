@@ -10,7 +10,8 @@ workflow/
 ├── skills/        the skills, grouped by purpose          → skills/README.md
 ├── loop/          the feature loop, its gate and lint      → loop/README.md
 ├── CLAUDE.global.md  the owner's full ~/.claude/CLAUDE.md, for reference
-└── bin/sync.py    keeps this repo in step with the owner's machine
+├── bin/sync.py    keeps this repo in step with the owner's machine
+└── bin/daily.py   updates skills from their sources every day, then commits and pushes
 ```
 
 ## The two halves
@@ -66,6 +67,22 @@ Claude Code reads `~/.claude/`, Codex and most other agents read `~/.agents/`, a
 5. `~/.claude/CLAUDE.md` is copied to `CLAUDE.global.md`.
 
 What's left for you is to commit and push.
+
+## Daily skill updates (for forks)
+
+`./install.sh --daily` schedules [`bin/daily.py`](bin/daily.py) on macOS. It runs at 10:00, even if no agent is open. If the Mac was asleep it runs on wake, and if it was off it runs at your next login. It runs at most once a day after a successful run.
+
+1. It asks each source in [`bin/skill-sources.json`](bin/skill-sources.json) whether it has new commits. Only a source that has is downloaded.
+2. Changed skills are replaced here, so your agents (which link to these files) get them at once.
+3. It commits the updates, then commits other changes under `skills/`, `loop/` and `CLAUDE.global.md`, and pushes to `main`. **Half-finished edits in those places are pushed too.** `skills/_new/` and the repo's other files are left for you.
+
+It sends a notification and **leaves a skill alone** if upstream removed or renamed it, turned it into a pointer, stopped the agent from launching it, or added a symlink, or if you edited your copy. A commit that looks like it holds a real API key is blocked. These checks don't review what upstream wrote: new instructions and scripts reach your agent and your public repo unread. Plugins aren't updated by this job.
+
+- **Needs:** push access to your own `origin`, so fork first.
+- **Run now:** `python3 bin/daily.py --force`
+- **Log:** `~/.agents/workflow-update.log`
+- **Stop:** `python3 bin/daily.py --uninstall`
+- **Tests:** `python3 bin/test_daily.py`
 
 ## Credits
 
