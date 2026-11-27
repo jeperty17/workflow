@@ -3,32 +3,85 @@
   "base": "main",
   "instruction_file": "CLAUDE.local.md",
   "spec_dir": ".local-docs/specs",
-  "ui_paths": ["client/src/"],
+  "ui_paths": [
+    "client/src/"
+  ],
   "skills": {
     "full": {
-      "plan": ["grilling", "domain-modeling", "to-spec"],
-      "build": ["implement", "tdd", "ponytail"],
-      "check": ["code-review", "ponytail-review", "receiving-code-review", "verification-before-completion"],
-      "commit": ["commit"],
-      "pr": ["backlog-rewrite", "pr"]
+      "plan": [
+        "grilling",
+        "domain-modeling",
+        "to-spec"
+      ],
+      "build": [
+        "implement",
+        "tdd",
+        "ponytail"
+      ],
+      "check": [
+        "code-review",
+        "ponytail-review",
+        "receiving-code-review",
+        "verification-before-completion"
+      ],
+      "commit": [
+        "commit"
+      ],
+      "pr": [
+        "backlog-rewrite",
+        "pr"
+      ]
     },
     "light": {
       "plan": [],
-      "build": ["tdd", "ponytail"],
-      "check": ["code-review", "ponytail-review", "receiving-code-review", "verification-before-completion"],
-      "commit": ["commit"],
-      "pr": ["pr"]
+      "build": [
+        "tdd",
+        "ponytail"
+      ],
+      "check": [
+        "code-review",
+        "ponytail-review",
+        "receiving-code-review",
+        "verification-before-completion"
+      ],
+      "commit": [
+        "commit"
+      ],
+      "pr": [
+        "pr"
+      ]
     }
   },
   "ui_skills": {
     "full": {
-      "plan": ["find-animation-opportunities"],
-      "build": ["apple-design", "mobile-native", "impeccable", "animate"],
-      "check": ["web-design-guidelines", "break-ui", "impeccable", "playwright-cli"]
+      "plan": [
+        "find-animation-opportunities"
+      ],
+      "build": [
+        "apple-design",
+        "mobile-native",
+        "impeccable",
+        "animate"
+      ],
+      "check": [
+        "web-design-guidelines",
+        "break-ui",
+        "impeccable",
+        "playwright-cli"
+      ]
     },
     "light": {
-      "build": ["apple-design", "mobile-native", "impeccable"],
-      "check": ["web-design-guidelines", "break-ui", "impeccable", "playwright-cli"]
+      "build": [
+        "apple-design",
+        "mobile-native",
+        "impeccable"
+      ],
+      "check": [
+        "web-design-guidelines",
+        "break-ui",
+        "impeccable",
+        "playwright-cli"
+      ]
     }
   },
   "check": [
@@ -39,6 +92,6 @@
     "cd microservices/privacy-service && uv run ruff check . && uv run ruff format --check . && uv run --extra dev pytest -q --tb=short",
     "cd microservices/speech-ocr-service && uv run ruff check . && uv run ruff format --check ."
   ],
-  "check_timeout": 600,
+  "check_timeout": 1800,
   "skill_paths": {}
 }

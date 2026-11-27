@@ -783,6 +783,389 @@
           "wait": 9000
         }
       ]
+    },
+    {
+      "name": "CP-24 Observations tab",
+      "path": "/assessment?ref=RPT-2026-0246&tab=observations",
+      "group": "assessment-tabs",
+      "setup": [
+        {
+          "waitFor": ".ob-row"
+        }
+      ]
+    },
+    {
+      "name": "CP-24 Observations tab empty",
+      "path": "/assessment?ref=RPT-2026-0247&tab=observations",
+      "group": "assessment-tabs",
+      "setup": [
+        {
+          "wait": 2500
+        }
+      ]
+    },
+    {
+      "name": "CP-24 Add observation menu",
+      "path": "/assessment?ref=RPT-2026-0247&tab=observations",
+      "group": "cp24-menus",
+      "setup": [
+        {
+          "wait": 2500
+        },
+        {
+          "click": "role:button|Add observation"
+        },
+        {
+          "wait": 800
+        }
+      ]
+    },
+    {
+      "name": "CP-24 Status filter open",
+      "path": "/assessment?ref=RPT-2026-0246&tab=observations",
+      "group": "cp24-menus",
+      "setup": [
+        {
+          "waitFor": ".ob-row"
+        },
+        {
+          "click": "role:button|^Status"
+        },
+        {
+          "wait": 800
+        }
+      ]
+    },
+    {
+      "name": "CP-24 Observation filled",
+      "path": "/assessment?ref=RPT-2026-0246&tab=observations",
+      "group": "cp24-observation",
+      "setup": [
+        {
+          "waitFor": ".ob-row"
+        },
+        {
+          "click": "text:Ammonia refrigeration, 1,200 kg charge"
+        },
+        {
+          "wait": 1500
+        }
+      ]
+    },
+    {
+      "name": "CP-24 Observation note only",
+      "path": "/assessment?ref=RPT-2026-0246&tab=observations",
+      "group": "cp24-observation",
+      "setup": [
+        {
+          "waitFor": ".ob-row"
+        },
+        {
+          "click": "text:Emergency plan dated 2025"
+        },
+        {
+          "wait": 1500
+        }
+      ]
+    },
+    {
+      "name": "CP-24 Observation note and recording",
+      "path": "/assessment?ref=RPT-2026-0246&tab=observations",
+      "group": "cp24-observation",
+      "setup": [
+        {
+          "waitFor": ".ob-row"
+        },
+        {
+          "click": "text:Ammonia charge of 1,200 kg"
+        },
+        {
+          "wait": 1500
+        }
+      ]
+    },
+    {
+      "name": "CP-24 Observation recording and pages",
+      "path": "/assessment?ref=RPT-2026-0246&tab=observations",
+      "group": "cp24-observation",
+      "setup": [
+        {
+          "waitFor": ".ob-row"
+        },
+        {
+          "click": "text:Notes from the loading dock walk"
+        },
+        {
+          "wait": 1500
+        }
+      ]
+    },
+    {
+      "name": "CP-24 Observation not sure",
+      "path": "/assessment?ref=RPT-2026-0246&tab=observations",
+      "group": "cp24-observation",
+      "setup": [
+        {
+          "waitFor": ".ob-row"
+        },
+        {
+          "click": "text:Addressable panel, no detection"
+        },
+        {
+          "wait": 1500
+        }
+      ]
+    },
+    {
+      "name": "CP-24 Observation suggestion failed",
+      "path": "/assessment?ref=RPT-2026-0246&tab=observations",
+      "group": "cp24-observation",
+      "setup": [
+        {
+          "waitFor": ".ob-row"
+        },
+        {
+          "click": "text:Door seals on freezer chamber"
+        },
+        {
+          "wait": 1500
+        }
+      ]
+    },
+    {
+      "name": "CP-24 New Observation",
+      "path": "/assessment?ref=RPT-2026-0246&tab=observations",
+      "group": "cp24-forms",
+      "setup": [
+        {
+          "waitFor": ".ob-row"
+        },
+        {
+          "click": "role:button|Add observation"
+        },
+        {
+          "wait": 700
+        },
+        {
+          "click": "role:button|Add observation manually"
+        },
+        {
+          "wait": 1500
+        }
+      ]
+    },
+    {
+      "name": "CP-24 Site Walk Proposals",
+      "path": "/assessment?ref=RPT-2026-0246&tab=observations",
+      "group": "cp24-walks",
+      "setup": [
+        {
+          "waitFor": ".ob-row"
+        },
+        {
+          "click": "role:button|Site walk proposals"
+        },
+        {
+          "wait": 1500
+        }
+      ]
+    },
+    {
+      "name": "CP-24 Proposal page",
+      "path": "/assessment?ref=RPT-2026-0246&tab=observations",
+      "group": "cp24-walks",
+      "setup": [
+        {
+          "waitFor": ".ob-row"
+        },
+        {
+          "click": "role:button|Site walk proposals"
+        },
+        {
+          "wait": 1500
+        },
+        {
+          "click": "text:Cold store walk"
+        },
+        {
+          "wait": 2500
+        }
+      ]
+    },
+    {
+      "name": "CP-24 Record a site walk",
+      "path": "/assessment?ref=RPT-2026-0247&tab=observations",
+      "group": "cp24-walks",
+      "sidebar": false,
+      "setup": [
+        {
+          "wait": 2500
+        },
+        {
+          "click": "role:button|Add observation"
+        },
+        {
+          "wait": 700
+        },
+        {
+          "click": "role:button|Record a site walk"
+        },
+        {
+          "wait": 2000
+        }
+      ]
+    },
+    {
+      "name": "F-12 Settings Walkthroughs closed",
+      "path": "/settings",
+      "group": "f12-settings",
+      "setup": [
+        {
+          "click": "role:button|^Walkthroughs$"
+        },
+        {
+          "wait": 700
+        }
+      ]
+    },
+    {
+      "name": "F-12 Settings Walkthroughs open",
+      "path": "/settings",
+      "group": "f12-settings",
+      "setup": [
+        {
+          "click": "role:button|^Walkthroughs$"
+        },
+        {
+          "wait": 700
+        },
+        {
+          "click": "role:button|Getting started"
+        },
+        {
+          "wait": 500
+        },
+        {
+          "click": "role:button|Day to day"
+        },
+        {
+          "wait": 500
+        }
+      ]
+    },
+    {
+      "name": "F-12 Settings Walkthroughs admin",
+      "path": "/settings",
+      "group": "f12-settings",
+      "user": "admin",
+      "setup": [
+        {
+          "click": "role:button|^Walkthroughs$"
+        },
+        {
+          "wait": 700
+        },
+        {
+          "click": "role:button|Admin tasks"
+        },
+        {
+          "wait": 500
+        }
+      ]
+    },
+    {
+      "name": "F-12 Welcome card",
+      "path": "/settings",
+      "group": "f12-bubble",
+      "sidebar": false,
+      "setup": [
+        {
+          "click": "role:button|^Walkthroughs$"
+        },
+        {
+          "wait": 700
+        },
+        {
+          "click": "role:button|Getting started"
+        },
+        {
+          "wait": 500
+        },
+        {
+          "click": "role:button|Play A quick look around"
+        },
+        {
+          "wait": 4000
+        }
+      ]
+    },
+    {
+      "name": "F-12 Walkthrough first step",
+      "path": "/settings",
+      "group": "f12-bubble",
+      "sidebar": false,
+      "setup": [
+        {
+          "click": "role:button|^Walkthroughs$"
+        },
+        {
+          "wait": 700
+        },
+        {
+          "click": "role:button|Day to day"
+        },
+        {
+          "wait": 500
+        },
+        {
+          "click": "role:button|Play Find a client"
+        },
+        {
+          "wait": 5000
+        }
+      ]
+    },
+    {
+      "name": "F-12 Walkthrough step with list",
+      "path": "/settings",
+      "group": "f12-bubble",
+      "sidebar": false,
+      "setup": [
+        {
+          "click": "role:button|^Walkthroughs$"
+        },
+        {
+          "wait": 700
+        },
+        {
+          "click": "role:button|Day to day"
+        },
+        {
+          "wait": 500
+        },
+        {
+          "click": "role:button|Play Use your Inbox"
+        },
+        {
+          "wait": 5000
+        }
+      ]
+    },
+    {
+      "name": "F-13 Help tip open",
+      "path": "/assessments",
+      "group": "f13-tip",
+      "setup": [
+        {
+          "wait": 1500
+        },
+        {
+          "click": "role:button|About the Stage column"
+        },
+        {
+          "wait": 600
+        }
+      ]
     }
   ],
   "groups": {
