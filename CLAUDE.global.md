@@ -104,6 +104,8 @@ If a change touches frontend code (UI, components, styles, routes, client-side l
 3. Check the result: `snapshot` for expected UI state, `console error` for runtime errors, `screenshot` if visual.
 4. `playwright-cli close`.
 
+For iOS apps, use XcodeBuildMCP in the simulator instead (build, run, drive the flow, screenshot).
+
 Report what was checked in the final recap. If the app can't be run, say so — don't claim it's verified.
 
 <!-- BEGIN @agent-native/skills -->
