@@ -20,7 +20,21 @@ Making screens look and feel right. Folder: [`design/`](design/)
 | [`redesign-existing-projects`](design/redesign-existing-projects/) | You're upgrading an existing site to premium quality: audit first, then fix without breaking things. (Upstream folded this into `design-taste-frontend`; this is the last version.) | | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
 | [`prototype`](design/prototype/) | One component's feel is the open question: builds 3–5 real versions behind an in-app picker to flip through. Manual only. | Plan (optional) | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
 | [`pick-ui-library`](design/pick-ui-library/) | You're about to hand-roll a hard widget (toasts, command menu, virtualised table, drag and drop) and want a trusted library instead. Manual only. | | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
+| [`ip-as-logo`](design/ip-as-logo/) | You want a simple, cute mascot character for a product: proposes three directions, then generates six candidates. Needs a top-tier image model (GPT Image 2, Nano Banana Pro/2, Seedance 5.0 Pro). | Plan (optional) | [s1dashu/ip-as-logo-skill](https://github.com/s1dashu/ip-as-logo-skill) |
 | [`ask-sonner`](design/ask-sonner/) | You're adding, styling or debugging toasts with Sonner. | | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
+
+## iOS
+Native iPhone apps in SwiftUI. Folder: [`ios/`](ios/). For the simulator (build, run, tap, screenshot) use the **XcodeBuildMCP** MCP server ([getsentry/XcodeBuildMCP](https://github.com/getsentry/XcodeBuildMCP)), the iOS stand-in for `playwright-cli`. Web-only skills (`web-design-guidelines`, `mobile-native`, `playwright-cli`, `animation-performance`, the design lint) don't apply to iOS.
+
+| Skill | Use it when… | Loop phase | Source |
+|---|---|---|---|
+| [`swiftui-pro`](ios/swiftui-pro/) | You're writing or reviewing SwiftUI: modern APIs, design, navigation, accessibility, performance. The main SwiftUI rulebook. | Plan, Build, Check | [twostraws/SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill) |
+| [`swiftui-expert-skill`](ios/swiftui-expert-skill/) | You need SwiftUI animation, transitions, state flow or Liquid Glass detail. Build-check its samples; some don't compile. | Build, Check | [AvdLee/SwiftUI-Agent-Skill](https://github.com/AvdLee/SwiftUI-Agent-Skill) |
+| [`swift-testing-pro`](ios/swift-testing-pro/) | You're writing or reviewing Swift Testing tests. | Build, Check | [twostraws/Swift-Testing-Agent-Skill](https://github.com/twostraws/Swift-Testing-Agent-Skill) |
+| [`swift-concurrency`](ios/swift-concurrency/) | Async work, actors, Sendable, data races, Swift 6 warnings. | Build, Check | [AvdLee/Swift-Concurrency-Agent-Skill](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill) |
+| [`widgetkit`](ios/widgetkit/) | Home Screen, Lock Screen widgets and Control Center controls. | Plan, Build | [dpearson2699/swift-ios-skills](https://github.com/dpearson2699/swift-ios-skills) |
+| [`app-intents`](ios/app-intents/) | Siri, Shortcuts, Action button and widget actions. | Plan, Build | [dpearson2699/swift-ios-skills](https://github.com/dpearson2699/swift-ios-skills) |
+| [`ios-accessibility`](ios/ios-accessibility/) | VoiceOver, Dynamic Type and accessibility audits. | Build, Check | [dpearson2699/swift-ios-skills](https://github.com/dpearson2699/swift-ios-skills) |
 
 ## Motion
 Deciding what moves, how, and what shouldn't. Folder: [`motion/`](motion/)
