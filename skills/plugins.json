@@ -1,7 +1,7 @@
 [
   {
     "plugin": "claude-mem@thedotmack",
-    "version": "17.2.4",
+    "version": "17.3.2",
     "marketplace": "thedotmack/claude-mem"
   },
   {
