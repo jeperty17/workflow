@@ -8,7 +8,7 @@
         ""
       ]
     ],
-    "synced": "eb43e517f0634edc421fc9176395bf81eac7ccda9eef91e7176826599ed0fc09"
+    "synced": "b91b823bd9283006b4cb5b49c87dcdc8469e46f6445c175308f1895b99ab9b2d"
   },
   "animation-performance": {
     "folder": "motion/animation-performance",
@@ -19,7 +19,7 @@
         ""
       ]
     ],
-    "synced": "960c43b5c3608e29a3ad241ed7a3759b471a4e07dfd178156268b90c5652a746"
+    "synced": "93ee9848f1c30eb53b433a28f3faf6848810d9ed365d3e22583e4db60d16ddf7"
   },
   "apple-design": {
     "folder": "design/apple-design",
@@ -30,7 +30,7 @@
         ""
       ]
     ],
-    "synced": "05056799c6848503d2e2adb53cfd85e70c3821820902c21a189601f516dd3b4e"
+    "synced": "c23cc7ad95251c6ea024886d4aadba345be1c3b125d55a51bcda1717cf0d8776"
   },
   "ask-sonner": {
     "folder": "design/ask-sonner",
@@ -41,7 +41,7 @@
         ""
       ]
     ],
-    "synced": "85ba3ee44972ca6bd50898a136ec79bb633a7618895e5e262bca0f6bdc887cc4"
+    "synced": "8c355b8ef214b36bc2f1e530f91c287ce75ffa53b646ebd41494d20844e29459"
   },
   "break-ui": {
     "folder": "design/break-ui",
@@ -52,7 +52,7 @@
         ""
       ]
     ],
-    "synced": "046de9269a2def1920671ec1ab845699aec001280bc3bd4b43cf69749ae7f8d8"
+    "synced": "0907726afc7af9bf8a4affd48a64aa6fed2d342e6ebc2552bed92c8c129fd7d6"
   },
   "design-taste-frontend": {
     "folder": "design/design-taste-frontend",
@@ -85,7 +85,7 @@
         ""
       ]
     ],
-    "synced": "4c5f91eab6496b303a12554a26656b4002a712ef1e126b70afcd33c267c5d354"
+    "synced": "6432db91e23ae6b6390391bb66799147584172fa4342a4173d715410cbb4c519"
   },
   "find-animation-opportunities": {
     "folder": "motion/find-animation-opportunities",
@@ -96,7 +96,7 @@
         ""
       ]
     ],
-    "synced": "52cdf3cd70afaf4dd6b04cdb29102b0aaf8c9bf1840e1d397591b4c96fe5c21e"
+    "synced": "080f93b8261f7ba4725624c37c94d4db771c0f0780744a9cd6760df7d747e14c"
   },
   "gh-stack": {
     "folder": "git-and-delivery/gh-stack",
@@ -140,7 +140,7 @@
       "agents",
       "scripts"
     ],
-    "synced": "7dc8a61d4b538582b27a48f3087b3a02266956b55e0ab17f0730c9f43ef82e1b"
+    "synced": "90d3a56968f7aa5a624205de90396a3449672efc281a179da7229dc227b90638"
   },
   "impeccable": {
     "folder": "design/impeccable",
@@ -159,7 +159,7 @@
         "agents"
       ]
     ],
-    "synced": "d9ca83aeab8eedd80d0d288d4f26e439e983376daf73b1c14a90a07e779f1d13"
+    "synced": "7fc15f1c0b984ff861a3199c915c900d1a164cacfa4d27613630e4b7a50482ea"
   },
   "improve-animations": {
     "folder": "motion/improve-animations",
@@ -170,7 +170,7 @@
         ""
       ]
     ],
-    "synced": "1b4e331c55239e6937b2fb6becf256ceb2520a9382727a0b301034d8718e3e9c"
+    "synced": "98f20819767b9e15925408d9d4d9b4fe78611d05b913e95dfa18cfa9c12ea2de"
   },
   "mobile-native": {
     "folder": "design/mobile-native",
@@ -181,7 +181,7 @@
         ""
       ]
     ],
-    "synced": "5dbd2f629d24b060c394df6427a846b657a202a2cffc05d7fc48eb322f2be156"
+    "synced": "b3273854d9c0f14351f3e460b71813474037199aa67da2eb61d56c8424933044"
   },
   "pick-ui-library": {
     "folder": "design/pick-ui-library",
@@ -192,7 +192,7 @@
         ""
       ]
     ],
-    "synced": "c787d0ce236c17aea0db30d720cac6bc138a72dded8813e17e0a90bd0107ce2c"
+    "synced": "612ff536214858b59e5e9fd8352dc9a58bf33beaf878f41f74142b7eb3c233ff"
   },
   "playwright-cli": {
     "folder": "quality/playwright-cli",
@@ -214,7 +214,7 @@
         ""
       ]
     ],
-    "synced": "c0124206e3cb70cf54e1e961674f5ff0b2f61df2bce9e2282adc5e0ab04a1dd5"
+    "synced": "fc9f4ab00097a5e445f137786c741db27a670a950af84ef9a66f223f1cba3c8f"
   },
   "quick-recap": {
     "folder": "agent-habits/quick-recap",
@@ -258,7 +258,7 @@
         ""
       ]
     ],
-    "synced": "db58c9335bf6664a009704312b607543616c307979783cc6950b0c4d052cda67"
+    "synced": "bd35d3255aa9b9a48041ae803f11c6afde89e879e3df722eb759290d100e5194"
   },
   "review-animations": {
     "folder": "motion/review-animations",
@@ -269,7 +269,7 @@
         ""
       ]
     ],
-    "synced": "0de5cd7b5ffe55397ecd5ce44679ab6de31ecac059793b6743f97ac41395a2c0"
+    "synced": "6501db84c0351b83712cb2c7d5a6ecc1f8e30e16b4f17739ad0c48ad9af4a6bf"
   },
   "stay-within-limits": {
     "folder": "agent-habits/stay-within-limits",
