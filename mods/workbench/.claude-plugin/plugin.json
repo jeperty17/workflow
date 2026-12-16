@@ -1,0 +1,6 @@
+{
+  "name": "workbench",
+  "version": "0.1.0",
+  "description": "Agents pane, plan-limit guard with handoff, context saver, loop gate row, model nudge and per-tier turn cost.",
+  "types": "./types/index.d.ts"
+}

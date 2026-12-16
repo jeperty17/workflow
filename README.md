@@ -9,6 +9,7 @@ workflow/
 ├── install.sh     one-time setup: links everything into ~/.agents and ~/.claude
 ├── skills/        the skills, grouped by purpose          → skills/README.md
 ├── loop/          the feature loop, its gate and lint      → loop/README.md
+├── mods/          optional Claude Code mods                → mods/workbench/README.md
 ├── CLAUDE.global.md  the owner's full ~/.claude/CLAUDE.md, for reference
 ├── bin/sync.py    keeps this repo in step with the owner's machine
 └── bin/daily.py   updates skills from their sources every day, then commits and pushes
