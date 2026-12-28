@@ -30,7 +30,7 @@
         ""
       ]
     ],
-    "synced": "c23cc7ad95251c6ea024886d4aadba345be1c3b125d55a51bcda1717cf0d8776"
+    "synced": "1583aaf04d9a271917897d636b5bf22dc930e5b8edc8517a423f437f402997fa"
   },
   "ask-sonner": {
     "folder": "design/ask-sonner",
@@ -52,7 +52,7 @@
         ""
       ]
     ],
-    "synced": "834dacbf5363fb2f46c95e81acc17e650310d5ef6cea585739860d2cb8017ada"
+    "synced": "3a3237149694f37801b342baef4e09fd2ca468bb6e0ab72503150bc5f0d1401c"
   },
   "design-taste-frontend": {
     "folder": "design/design-taste-frontend",
@@ -85,7 +85,7 @@
         ""
       ]
     ],
-    "synced": "6432db91e23ae6b6390391bb66799147584172fa4342a4173d715410cbb4c519"
+    "synced": "d7f2ab8377cf1208694501f61be26a0b7097f463b667f3de2a77a8eefced9f2d"
   },
   "find-animation-opportunities": {
     "folder": "motion/find-animation-opportunities",
@@ -140,7 +140,7 @@
       "agents",
       "scripts"
     ],
-    "synced": "90d3a56968f7aa5a624205de90396a3449672efc281a179da7229dc227b90638"
+    "synced": "d9490cea071f3650da230c4e1edb2406264fbd304c7f09aae84d4fd8fc4e56cd"
   },
   "impeccable": {
     "folder": "design/impeccable",
@@ -159,7 +159,7 @@
         "agents"
       ]
     ],
-    "synced": "7fc15f1c0b984ff861a3199c915c900d1a164cacfa4d27613630e4b7a50482ea"
+    "synced": "82b39a24b391c68924d1d09fbc2772b25923a5ad9cfeee7da7ddaa9cb7ae01b4"
   },
   "improve-animations": {
     "folder": "motion/improve-animations",
@@ -170,7 +170,7 @@
         ""
       ]
     ],
-    "synced": "6d74ff8bdaf28d2d58a36cfe3716d6062daed81b28d22db41ea25c2e921de281"
+    "synced": "43cbebe9a35d8b7ff744890766cff5d6407b2d0655e72bdf88f066e92d3bd05e"
   },
   "mobile-native": {
     "folder": "design/mobile-native",
@@ -181,7 +181,7 @@
         ""
       ]
     ],
-    "synced": "b3273854d9c0f14351f3e460b71813474037199aa67da2eb61d56c8424933044"
+    "synced": "29acdb8456e43b411b51192e7ec5a9fd1ee0c39f0d634a0c660bf7d0842142ab"
   },
   "pick-ui-library": {
     "folder": "design/pick-ui-library",
@@ -214,7 +214,7 @@
         ""
       ]
     ],
-    "synced": "fc9f4ab00097a5e445f137786c741db27a670a950af84ef9a66f223f1cba3c8f"
+    "synced": "b0aaebc436bbb69f3250bbc69817c2b05707434abd7dfff8d0d5c9b3ff6732fb"
   },
   "quick-recap": {
     "folder": "agent-habits/quick-recap",
