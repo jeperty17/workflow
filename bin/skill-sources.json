@@ -140,7 +140,7 @@
       "agents",
       "scripts"
     ],
-    "synced": "d9490cea071f3650da230c4e1edb2406264fbd304c7f09aae84d4fd8fc4e56cd"
+    "synced": "5463b11df3728b7c2464f41f124a9f3b4a914ba1d7340c762dc59f86dccc8fab"
   },
   "impeccable": {
     "folder": "design/impeccable",
@@ -159,7 +159,7 @@
         "agents"
       ]
     ],
-    "synced": "82b39a24b391c68924d1d09fbc2772b25923a5ad9cfeee7da7ddaa9cb7ae01b4"
+    "synced": "14ae06b35125f67cd93a138bb0cd6a7e39dcc38733c8453d415d4c77b402847e"
   },
   "improve-animations": {
     "folder": "motion/improve-animations",
