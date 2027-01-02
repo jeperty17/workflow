@@ -85,7 +85,7 @@
         ""
       ]
     ],
-    "synced": "d7f2ab8377cf1208694501f61be26a0b7097f463b667f3de2a77a8eefced9f2d"
+    "synced": "94dad3471e6d945ced9d5fe0b4e9c27c2b04fb515aabf122cdb73f0aace62f94"
   },
   "find-animation-opportunities": {
     "folder": "motion/find-animation-opportunities",
@@ -159,7 +159,7 @@
         "agents"
       ]
     ],
-    "synced": "14ae06b35125f67cd93a138bb0cd6a7e39dcc38733c8453d415d4c77b402847e"
+    "synced": "54ece2d8841374dc4d17e798dd3f4d5a621ab0a93c14fa40dcf46836d61673bb"
   },
   "improve-animations": {
     "folder": "motion/improve-animations",
@@ -170,7 +170,7 @@
         ""
       ]
     ],
-    "synced": "43cbebe9a35d8b7ff744890766cff5d6407b2d0655e72bdf88f066e92d3bd05e"
+    "synced": "5450e243ec2c539e348d7776299ad123c508c45c12e421054ebb54f5da12550e"
   },
   "mobile-native": {
     "folder": "design/mobile-native",
@@ -181,7 +181,7 @@
         ""
       ]
     ],
-    "synced": "29acdb8456e43b411b51192e7ec5a9fd1ee0c39f0d634a0c660bf7d0842142ab"
+    "synced": "69ef8e3f7e7b11b4c969e7f26b1ee053cd016a532e055b0d3edce7eec2e677ac"
   },
   "pick-ui-library": {
     "folder": "design/pick-ui-library",
@@ -214,7 +214,7 @@
         ""
       ]
     ],
-    "synced": "b0aaebc436bbb69f3250bbc69817c2b05707434abd7dfff8d0d5c9b3ff6732fb"
+    "synced": "5e540a69af90ff306f481b1ca7503290128b12ba05993943f1fe7a9d1b9c798d"
   },
   "quick-recap": {
     "folder": "agent-habits/quick-recap",
